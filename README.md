@@ -1,7 +1,7 @@
 # compliance_layer_mvp
 
 **在线阅读**：[GitHub](https://github.com/johboby/compliance-layer-mvp) ｜ [Gitee](https://gitee.com/deepcy/compliance-layer-mvp) ｜ [GitCode](https://gitcode.com/a313136031/compliance-layer-mvp)
-**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/compliance-layer-mvp/wiki)
+**详细文档**：[docs/index.md](docs/index.md)
 
 
 AI 合规执行层 MVP 的**内嵌能力原型**：纯 Python 标准库，无服务、无端口、无数据库、无网络调用。
