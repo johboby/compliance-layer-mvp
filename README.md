@@ -1,5 +1,9 @@
 # compliance_layer_mvp
 
+**在线阅读**：[GitHub](https://github.com/johboby/compliance-layer-mvp) ｜ [Gitee](https://gitee.com/deepcy/compliance-layer-mvp) ｜ [GitCode](https://gitcode.com/a313136031/compliance-layer-mvp)
+**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/compliance-layer-mvp/wiki)
+
+
 AI 合规执行层 MVP 的**内嵌能力原型**：纯 Python 标准库，无服务、无端口、无数据库、无网络调用。
 
 > ⚠️ 这是机会 6/2 的内嵌能力验证原型，**不是独立产品，也不是认证实现**。不宣称符合任何预计 2027 年才全部定稿的欧盟 AI 法案配套技术标准，不产出可供送检的独立实体。默认策略为 `shadow`：未定稿能力只落记录、不进入对外承诺，随时可关。
@@ -43,3 +47,17 @@ env = wrap_output(content, model=..., actor=..., key=主产品注入的密钥,
 ## 明确不做
 
 独立 SaaS / 控制台 / 账号体系、合规认证判定、法规条文映射、注册数据库对接、跨厂商水印互认、第三方存证、独立商业化。若平台侧原生覆盖三项能力，本模块直接下线，不留独立资产。
+
+## 相关项目
+
+- [decision-ledger-mvp](https://github.com/johboby/decision-ledger-mvp) — 规则版本化 + 例外申请流 + 可回放决策卡
+- [evidence-guard-mvp](https://github.com/johboby/evidence-guard-mvp) — 证据锚定的提交前核险，逐字回溯一手依据
+- [hybrid-ai-v05](https://github.com/johboby/hybrid-ai-v05) — 混合AI前沿架构落地方案研究与参考实现
+
+## 联系与交流
+
+- **公众号**：揽月界（企业介绍与产品动态）
+- **邮箱**：samhoclub@163.com
+- **微信**：cy321one
+- **博客**：https://johboby.github.io/lanyuejie-blog/
+- **问题反馈**：提交 [Issues](https://github.com/johboby/compliance-layer-mvp/issues)，或通过邮箱/微信联系
